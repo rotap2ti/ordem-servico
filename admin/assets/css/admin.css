@@ -1,0 +1,34 @@
+.os-admin .os-search{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 6px}
+.os-admin .os-search input[type=search]{min-width:260px}
+.os-admin .os-count{margin:6px 0;color:#646970}
+.os-admin .os-table-wrap{overflow-x:auto}
+.os-admin .os-table .column-numero{width:80px}
+.os-admin .os-actions{white-space:normal;line-height:2}
+.os-admin .os-actions .button-link{color:#2271b1;text-decoration:underline;cursor:pointer}
+.os-admin .os-delete,.os-admin .os-actions .os-delete{color:#b32d2e}
+.os-admin .os-badge{display:inline-block;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#f0f0f1;color:#3c434a}
+.os-admin .os-badge-aberta{background:#dbe9f7;color:#0a4b78}
+.os-admin .os-badge-em_andamento{background:#fcf0c8;color:#7a5b00}
+.os-admin .os-badge-concluida{background:#d3f0da;color:#1a6a2d}
+.os-admin .os-badge-cancelada{background:#f6d6d6;color:#8a1f1f}
+.os-admin .os-share{position:relative;display:inline-block}
+.os-admin .os-share-menu{position:absolute;z-index:20;left:0;top:100%;min-width:170px;background:#fff;border:1px solid #c3c4c7;border-radius:4px;box-shadow:0 3px 10px rgba(0,0,0,.15);padding:6px 0;display:flex;flex-direction:column}
+.os-admin .os-share-menu[hidden]{display:none}
+.os-admin .os-share-menu a,.os-admin .os-share-menu .button-link{display:block;padding:6px 14px;text-align:left;text-decoration:none;color:#1d2327}
+.os-admin .os-share-menu a:hover,.os-admin .os-share-menu .button-link:hover{background:#f0f6fc}
+.os-admin .os-share-menu .button-link[hidden]{display:none}
+.os-admin .os-service-row{display:flex;gap:8px;align-items:flex-start;margin-bottom:8px;max-width:640px}
+.os-admin .os-service-row textarea{flex:1;min-width:0}
+.os-admin .os-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px;margin-top:16px}
+.os-admin .os-card{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:4px 20px 14px}
+.os-admin .os-card h2{margin-top:16px}
+.os-admin .os-details{width:100%;border-collapse:collapse}
+.os-admin .os-details th{text-align:left;width:140px;padding:6px 8px 6px 0;color:#50575e;font-weight:600;vertical-align:top}
+.os-admin .os-details td{padding:6px 0}
+.os-admin .os-services-list li{margin-bottom:8px;padding:8px 10px;background:#f6f7f7;border-radius:4px}
+.os-admin .os-link-field{font-family:monospace}
+.os-admin .os-logo-preview img{max-width:200px;max-height:90px;border:1px solid #dcdcde;padding:6px;background:#fff}
+.os-admin .os-inline-form{display:flex;flex-wrap:wrap;gap:8px}
+.os-admin .os-log{max-height:320px;overflow:auto;background:#1d2327;color:#e2e4e7;padding:12px;border-radius:4px;font-size:12px;white-space:pre-wrap;word-break:break-all}
+.os-admin .os-toast{position:fixed;right:20px;bottom:20px;background:#1d2327;color:#fff;padding:10px 16px;border-radius:4px;z-index:100000}
+@media (max-width:782px){.os-admin .os-search input[type=search]{min-width:0;flex:1 1 100%}.os-admin .os-service-row{flex-direction:column}}
